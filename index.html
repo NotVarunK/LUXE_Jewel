@@ -1,0 +1,839 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUXE - Timeless Elegance | Anti-Tarnish Jewelry</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background-color: #fefefe;
+            color: #1a1a1a;
+            line-height: 1.5;
+            font-weight: 400;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header */
+        header {
+            background: rgba(255, 255, 255, 0.98);
+            backdrop-filter: blur(20px);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 1px solid #f0f0f0;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 40px;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: 900;
+            letter-spacing: 3px;
+            color: #333;
+            text-transform: uppercase;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 50px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #333;
+            font-weight: 600;
+            font-size: 15px;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+            transition: all 0.3s ease;
+        }
+
+        .nav-links a:hover {
+            color: #DAA58C;
+        }
+
+        .cart-search {
+            display: flex;
+            gap: 20px;
+            align-items: center;
+        }
+
+        .search-btn {
+            color: #333;
+            font-size: 15px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            background: none;
+            border: none;
+        }
+
+        .search-btn:hover {
+            color: #DAA58C;
+        }
+
+        .cart-btn {
+            background: #B8947B;
+            color: white;
+            padding: 12px 24px;
+            border: none;
+            font-weight: 600;
+            font-size: 15px;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+        }
+
+        .cart-btn:hover {
+            background: #A0816B;
+        }
+
+        /* Hero Section */
+        .hero {
+            margin-top: 80px;
+            background: #f8f6f4;
+            padding: 60px 0;
+            display: flex;
+            align-items: center;
+            min-height: 70vh;
+        }
+
+        .hero-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 80px;
+            align-items: center;
+            width: 100%;
+        }
+
+        .hero-text h1 {
+            font-family: 'Crimson Text', serif;
+            font-size: 72px;
+            font-weight: 700;
+            line-height: 1.1;
+            margin-bottom: 24px;
+            color: #2d2d2d;
+        }
+
+        .hero-text h1 .elegant {
+            color: #C4A484;
+            font-weight: 700;
+        }
+
+        .hero-text p {
+            font-family: 'Crimson Text', serif;
+            font-size: 20px;
+            font-weight: 400;
+            color: #6b6b6b;
+            margin-bottom: 32px;
+            line-height: 1.6;
+            max-width: 480px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 20px;
+        }
+
+        .btn-primary {
+            background: #B8947B;
+            color: white;
+            padding: 16px 32px;
+            border: none;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+            font-size: 14px;
+        }
+
+        .btn-primary:hover {
+            background: #A0816B;
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: #B8947B;
+            padding: 16px 32px;
+            border: 2px solid #B8947B;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+            font-size: 14px;
+        }
+
+        .btn-secondary:hover {
+            background: #B8947B;
+            color: white;
+        }
+
+        .hero-image {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #e8e6e4, #f2f0ee);
+            border-radius: 20px;
+            padding: 60px;
+            position: relative;
+        }
+
+        /* NEW CSS for the hero image */
+        .hero-ring-img {
+            width: 400px;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 20px;
+        }
+
+        .hero-features {
+            display: flex;
+            gap: 60px;
+            margin-top: 40px;
+            justify-content: flex-start;
+        }
+
+        .hero-feature {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 14px;
+            color: #666;
+        }
+
+        .hero-feature::before {
+            content: "●";
+            color: #B8947B;
+            font-size: 12px;
+        }
+
+        /* Curated Section */
+        .curated-section {
+            background: white;
+            padding: 80px 0;
+            text-align: center;
+        }
+
+        .curated-title {
+            font-size: 3.5rem;
+            font-weight: 900;
+            margin-bottom: 20px;
+            color: #333;
+        }
+
+        .curated-title .you {
+            color: #B8947B;
+            font-style: italic;
+        }
+
+        .curated-subtitle {
+            font-size: 1.1rem;
+            color: #666;
+            margin-bottom: 60px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .curated-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            margin-top: 60px;
+        }
+
+        .curated-item {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s ease;
+        }
+
+        .curated-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+        }
+
+        .curated-image {
+            width: 100%;
+            height: 350px;
+            background: #f8f6f4;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .curated-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .curated-pricing {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 20px;
+        }
+
+        .current-price {
+            font-family: 'Inter', sans-serif;
+            font-size: 24px;
+            font-weight: 700;
+            color: #1a1a1a;
+            letter-spacing: -0.01em;
+        }
+
+        .original-price {
+            font-family: 'Inter', sans-serif;
+            font-size: 16px;
+            font-weight: 400;
+            color: #999;
+            text-decoration: line-through;
+            letter-spacing: -0.01em;
+        }
+
+        .add-to-cart-btn {
+            font-family: 'Crimson Text', serif;
+            width: 100%;
+            background: linear-gradient(135deg, #C4A484, #B8947B);
+            color: white;
+            padding: 16px 20px;
+            border: none;
+            border-radius: 35px;
+            font-weight: 600;
+            font-size: 14px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 12px rgba(196, 164, 132, 0.2);
+        }
+
+        .add-to-cart-btn:hover {
+            background: linear-gradient(135deg, #B8947B, #A0816B);
+            transform: translateY(-1px);
+            box-shadow: 0 6px 16px rgba(196, 164, 132, 0.3);
+        }
+
+        .curated-info {
+            padding: 20px;
+            text-align: left;
+        }
+
+        .curated-category {
+            font-size: 13px;
+            color: #B8947B;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 8px;
+            font-weight: 500;
+        }
+
+        .curated-name {
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: #333;
+            margin-bottom: 10px;
+        }
+
+        /* Why Choose LUXE Section */
+        .why-luxe {
+            background: #f5f3f1;
+            padding: 80px 0;
+            text-align: center;
+        }
+
+        .why-luxe-title {
+            font-size: 3.5rem;
+            font-weight: 900;
+            margin-bottom: 20px;
+            color: #333;
+        }
+
+        .why-luxe-title .luxe {
+            color: #B8947B;
+        }
+
+        .why-luxe-subtitle {
+            font-size: 1.1rem;
+            color: #666;
+            margin-bottom: 60px;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 40px;
+            margin-top: 60px;
+        }
+
+        .feature-card {
+            background: white;
+            padding: 40px 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s ease;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+        }
+
+        .feature-icon {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        .feature-title {
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: #333;
+            margin-bottom: 15px;
+        }
+
+        .feature-desc {
+            font-size: 0.95rem;
+            color: #666;
+            line-height: 1.6;
+        }
+
+        /* Footer */
+        footer {
+            background: #2c2c2c;
+            color: white;
+            padding: 60px 0 30px;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 2fr;
+            gap: 60px;
+            margin-bottom: 40px;
+        }
+
+        .footer-brand h3 {
+            font-size: 2rem;
+            font-weight: 900;
+            letter-spacing: 2px;
+            margin-bottom: 20px;
+            color: white;
+        }
+
+        .footer-brand p {
+            color: #ccc;
+            line-height: 1.6;
+            margin-bottom: 20px;
+            font-size: 0.95rem;
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 15px;
+        }
+
+        .social-icon {
+            width: 40px;
+            height: 40px;
+            background: #B8947B;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .social-icon:hover {
+            background: #A0816B;
+            transform: scale(1.1);
+        }
+
+        .footer-section h4 {
+            font-size: 1.2rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+            color: white;
+        }
+
+        .footer-section a {
+            color: #ccc;
+            text-decoration: none;
+            display: block;
+            margin-bottom: 10px;
+            font-size: 0.95rem;
+            transition: color 0.3s ease;
+        }
+
+        .footer-section a:hover {
+            color: #B8947B;
+        }
+
+        .newsletter {
+            color: #ccc;
+            margin-bottom: 20px;
+            font-size: 0.95rem;
+        }
+
+        .newsletter-form {
+            display: flex;
+            gap: 10px;
+        }
+
+        .newsletter-input {
+            flex: 1;
+            padding: 12px 16px;
+            background: #404040;
+            border: 1px solid #555;
+            color: white;
+            font-size: 0.9rem;
+        }
+
+        .newsletter-input::placeholder {
+            color: #999;
+        }
+
+        .newsletter-btn {
+            background: #B8947B;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            font-weight: 600;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            cursor: pointer;
+            transition: background 0.3s ease;
+        }
+
+        .newsletter-btn:hover {
+            background: #A0816B;
+        }
+
+        /* Mobile Responsiveness */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+
+            .hero-content {
+                grid-template-columns: 1fr;
+                gap: 40px;
+                text-align: center;
+            }
+
+            .hero-text h1 {
+                font-size: 2.5rem;
+            }
+
+            .curated-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .features-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-content {
+                grid-template-columns: 1fr;
+                text-align: center;
+                gap: 40px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <div class="logo">LUXE</div>
+            <ul class="nav-links">
+                <li><a href="rings.html">Rings</a></li>
+                <li><a href="necklaces.html">Necklaces</a></li>
+                <li><a href="earrings.html">Earrings</a></li>
+                <li><a href="bracelets.html">Bracelets</a></li>
+            </ul>
+            <div class="cart-search">
+                <button class="search-btn">Search</button>
+                <a href="cart.html" class="cart-btn">Cart</a>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>Timeless<br><span class="elegant">Elegance</span></h1>
+                    <p>Discover our curated collection of anti-tarnish jewelry. From ₹199 to ₹1999 - luxury that lasts, crafted for the modern generation.</p>
+                    <div class="hero-buttons">
+                        <a href="#curated" class="btn-primary">Shop Collection</a>
+                        </div>
+                    <div class="hero-features">
+                        <div class="hero-feature">Anti-Tarnish Guarantee</div>
+                        <div class="hero-feature">Pan-India Delivery</div>
+                        <div class="hero-feature">Premium Quality</div>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="images/main/hero-ring.jpg" alt="A beautiful gold ring" class="hero-ring-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="curated-section" id="curated">
+        <div class="container">
+            <h2 class="curated-title">Curated for <span class="you">You</span></h2>
+            <p class="curated-subtitle">Every piece tells a story. Discover jewelry that complements your style, built to last with our anti-tarnish technology.</p>
+            
+            <div class="curated-grid">
+                <div class="curated-item">
+                    <div class="curated-image">
+                        <img src="images/main/chain-necklace.jpg" alt="Crystal Charm Necklace">
+                    </div>
+                    <div class="curated-info">
+                        <div class="curated-category">Necklaces</div>
+                        <div class="curated-name">Crystal Charm Necklace</div>
+                        <div class="curated-pricing">
+                            <span class="current-price">₹750</span>
+                            <span class="original-price">₹950</span>
+                        </div>
+                        <button class="add-to-cart-btn">ADD TO CART</button>
+                    </div>
+                </div>
+
+                <div class="curated-item">
+                    <div class="curated-image">
+                        <img src="images/main/jewelry-collection.jpg" alt="Heart Pearl Necklace">
+                    </div>
+                    <div class="curated-info">
+                        <div class="curated-category">Necklaces</div>
+                        <div class="curated-name">Heart Pearl Necklace</div>
+                        <div class="curated-pricing">
+                            <span class="current-price">₹350</span>
+                            <span class="original-price">₹499</span>
+                        </div>
+                        <button class="add-to-cart-btn">ADD TO CART</button>
+                    </div>
+                </div>
+
+                <div class="curated-item">
+                    <div class="curated-image">
+                        <img src="images/main/blue-necklace.jpg" alt="Vintage Blue Necklace">
+                    </div>
+                    <div class="curated-info">
+                        <div class="curated-category">Necklaces</div>
+                        <div class="curated-name">Vintage Blue Necklace</div>
+                        <div class="curated-pricing">
+                            <span class="current-price">₹350</span>
+                            <span class="original-price">₹499</span>
+                        </div>
+                        <button class="add-to-cart-btn">ADD TO CART</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="curated-grid" style="margin-top: 30px;">
+                <div class="curated-item">
+                    <div class="curated-image">
+                        <img src="images/main/wave-necklace.jpg" alt="Wave Necklace">
+                    </div>
+                    <div class="curated-info">
+                        <div class="curated-category">Necklaces</div>
+                        <div class="curated-name">Wave Necklace</div>
+                        <div class="curated-pricing">
+                            <span class="current-price">₹290</span>
+                            <span class="original-price">₹399</span>
+                        </div>
+                        <button class="add-to-cart-btn">ADD TO CART</button>
+                    </div>
+                </div>
+
+                <div class="curated-item">
+                    <div class="curated-image">
+                        <img src="images/main/heart-set-necklace.jpg" alt="Heart Set">
+                    </div>
+                    <div class="curated-info">
+                        <div class="curated-category">Necklaces</div>
+                        <div class="curated-name">Heart Set</div>
+                        <div class="curated-pricing">
+                            <span class="current-price">₹420</span>
+                            <span class="original-price">₹599</span>
+                        </div>
+                        <button class="add-to-cart-btn">ADD TO CART</button>
+                    </div>
+                </div>
+
+                <div class="curated-item">
+                    <div class="curated-image">
+                        <img src="images/main/rings-set.jpg" alt="Ring Set">
+                    </div>
+                    <div class="curated-info">
+                        <div class="curated-category">Rings</div>
+                        <div class="curated-name">Ring Set</div>
+                        <div class="curated-pricing">
+                            <span class="current-price">₹380</span>
+                            <span class="original-price">₹549</span>
+                        </div>
+                        <button class="add-to-cart-btn">ADD TO CART</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="why-luxe">
+        <div class="container">
+            <h2 class="why-luxe-title">Why Choose <span class="luxe">LUXE</span></h2>
+            <p class="why-luxe-subtitle">We're not just another jewelry brand. We're revolutionizing how Gen-Z experiences luxury.</p>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">✨</div>
+                    <h3 class="feature-title">Anti-Tarnish Technology</h3>
+                    <p class="feature-desc">Advanced coating ensures your jewelry stays brilliant for years, maintaining its original luster.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">💎</div>
+                    <h3 class="feature-title">Premium Craftsmanship</h3>
+                    <p class="feature-desc">Each piece is meticulously crafted with attention to detail, combining traditional techniques with modern design.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">🏷️</div>
+                    <h3 class="feature-title">Affordable Luxury</h3>
+                    <p class="feature-desc">High-quality jewelry from ₹199 to ₹1999, making luxury accessible to the modern generation.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">🚀</div>
+                    <h3 class="feature-title">Pan-India Delivery</h3>
+                    <p class="feature-desc">Fast and secure delivery across India, bringing luxury jewelry right to your doorstep.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>LUXE</h3>
+                    <p>Timeless elegance meets modern innovation. Anti-tarnish jewelry crafted for the next generation.</p>
+                    <div class="social-icons">
+                        <a href="#" class="social-icon">IG</a>
+                        <a href="#" class="social-icon">FB</a>
+                        <a href="#" class="social-icon">TW</a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Products</h4>
+                    <a href="#rings">Rings</a>
+                    <a href="#necklaces">Necklaces</a>
+                    <a href="#earrings">Earrings</a>
+                    <a href="#bracelets">Bracelets</a>
+                    <a href="#sets">Sets</a>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Customer Care</h4>
+                    <a href="#sizing">Size Guide</a>
+                    <a href="#care">Care Instructions</a>
+                    <a href="#returns">Returns & Exchange</a>
+                    <a href="#shipping">Shipping Info</a>
+                    <a href="#contact">Contact Us</a>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Stay Connected</h4>
+                    <p class="newsletter">Subscribe for exclusive offers and new collection updates.</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Your email" class="newsletter-input">
+                        <button class="newsletter-btn">Subscribe</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Header scroll effect
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.style.background = 'rgba(255, 255, 255, 0.98)';
+                header.style.boxShadow = '0 2px 20px rgba(0, 0, 0, 0.1)';
+            } else {
+                header.style.background = 'rgba(255, 255, 255, 0.98)';
+                header.style.boxShadow = 'none';
+            }
+        });
+
+        // Newsletter subscription
+        document.querySelector('.newsletter-btn').addEventListener('click', function() {
+            const email = document.querySelector('.newsletter-input').value;
+            if (email) {
+                this.style.background = '#27AE60';
+                this.textContent = 'Subscribed!';
+                setTimeout(() => {
+                    this.style.background = '#B8947B';
+                    this.textContent = 'Subscribe';
+                    document.querySelector('.newsletter-input').value = '';
+                }, 3000);
+            }
+        });
+    </script>
+</body>
+</html>
